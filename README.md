@@ -2,7 +2,7 @@
 
 - 🖥️ I'm a self-taught backend engineer who mostly writes Python and Go
 - 🔨 I'm currently building [Zelverra](https://github.com/DingVersion3/zelverra), a desktop app that takes the repetitive parts out of job hunting
-- 🎓 I'm working through [Boot.dev](https://www.boot.dev/u/ding), and Zelverra is my capstone project
+- 🎓 I just completed the Go backend course on [Boot.dev](https://www.boot.dev/u/ding) with [Zelverra](https://github.com/DingVersion3/zelverra) being my capstone project
 - 💼 I'm looking for a **backend or software engineer role** in Python or Go, junior and entry-level included
 - 🎮 I go by Ding online, and I run [ScuttleBuddy](https://www.scuttlebuddy.lol), a League of Legends Discord bot
 
@@ -23,16 +23,25 @@
 
 <sub>Click a badge to see the work behind it.</sub>
 
-**Languages**
+<table>
+<tr>
+<td><strong>Languages</strong></td>
+<td>
+
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/DingVersion3?tab=repositories&language=python)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/DingVersion3?tab=repositories&language=go)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/DingVersion3/zelverra)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/DingVersion3?tab=repositories&language=javascript)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)](https://github.com/Waypoint-Roleplay/ding_laptop)
 [![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)](https://github.com/DingVersion3/Chirpy-Server)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-**Backend**
+</td>
+</tr>
+<tr>
+<td><strong>Backend</strong></td>
+<td>
+
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://github.com/DingVersion3/time-tracker-react)
 [![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)](https://github.com/DingVersion3/league-discord-bot)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/DingVersion3/Chirpy-Server)
@@ -41,7 +50,12 @@
 [![Goose](https://img.shields.io/badge/Goose-4B5563?style=flat-square)](https://github.com/DingVersion3/Chirpy-Server)
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)](https://github.com/DingVersion3/learn-pub-sub-starter)
 
-**Frontend**
+</td>
+</tr>
+<tr>
+<td><strong>Frontend</strong></td>
+<td>
+
 [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/DingVersion3/zelverra)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://github.com/DingVersion3/zelverra)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://github.com/DingVersion3/zelverra)
@@ -49,11 +63,23 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://github.com/DingVersion3/scuttlebuddy-site)
 [![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)](https://github.com/DingVersion3/scuttlebuddy-site)
 
-**AI**
+</td>
+</tr>
+<tr>
+<td><strong>AI</strong></td>
+<td>
+
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://github.com/DingVersion3/zelverra)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)](https://github.com/DingVersion3/zelverra)
 [![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)](https://github.com/DingVersion3/zelverra)
 [![MCP](https://img.shields.io/badge/MCP-3F3F46?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://github.com/DingVersion3/league-discord-bot)
 
-**Cloud and tools**
+</td>
+</tr>
+<tr>
+<td><strong>Cloud&nbsp;and&nbsp;tools</strong></td>
+<td>
+
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/DingVersion3/Docker-learning)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/DingVersion3/zelverra/tree/main/.github/workflows)
 [![AWS S3](https://img.shields.io/badge/AWS%20S3-232F3E?style=flat-square)](https://github.com/DingVersion3/learn-file-storage-s3-golang-starter)
@@ -63,3 +89,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
+
+</td>
+</tr>
+</table>
